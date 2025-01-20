@@ -1,25 +1,25 @@
 # Introduction
 ` `
-# WEEK 1
+# Week 1
 ## Input
 ` `
 ## Output
 ` `
-# WEEK 2 
+# Week 2 
 ## Iteration
 ` `
 ## Selection
 ` `
-# WEEK 3 
+# Week 3 
 ## Classes
 ` `
 ## Objects
 ` `
-# WEEK 4
+# Week 4
 ## Data Structures
 ` `
 ## Collections
 ` `
-# WEEK 5 
+# Week 5 
 ## Consolidation
 ` `
