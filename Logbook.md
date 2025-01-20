@@ -20,5 +20,6 @@
 ` `
 ## Collections
 ` `
-# WEEK 5 (Consolidation)
+# WEEK 5 
+## Consolidation
 ` `
