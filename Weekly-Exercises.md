@@ -1,10 +1,10 @@
-# Week 1
+`WEEK 1 (Input/Output)`
 
-# Week 2
+`WEEK 2 (Iteration/Selection)`
 
-# Week 3
+`WEEK 3 (Classes and Objects)`
 
-# Week 4
+`WEEK 4 (Data Structures & Collections)`
 
-# Week 5
+`WEEK 5 (Consolidation)`
 
