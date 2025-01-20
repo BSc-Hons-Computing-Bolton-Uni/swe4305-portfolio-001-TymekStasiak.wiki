@@ -1,1 +1,1 @@
-`SWE4305 - OO Programming: Tymoteusz Stasiak - 100195304`
+`SWE4305 - OO Programming: Tymek Stasiak - 24330028`
