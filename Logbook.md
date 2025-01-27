@@ -2,15 +2,13 @@
 `I will construct logically and syntactically correct programs by utilising appropriate  programming constructs, notations and conventions. I will also demonstrate systematic testing of programmed solutions to identify and correct  syntax, semantic and logical errors `
 # Week 1
 ## Input
-`
-// Hello World Program
+` // Hello World Program
 
 class Main {
     public static void main(String[] args) {
         System.out.println("Hello, World!");
     }
-}
-`
+} `
 ## Output
 ` `
 # Week 2 
