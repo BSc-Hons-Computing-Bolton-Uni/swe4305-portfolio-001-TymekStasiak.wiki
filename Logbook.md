@@ -4,7 +4,8 @@
 ## Input
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-TymekStasiak/blob/main/week1input.png?raw=true)
 ## Output
-` `
+![image](https://github.com/user-attachments/assets/b98810f5-bb92-419e-b733-ee8c06015e82)
+
 # Week 2 
 ## Iteration
 ` `
