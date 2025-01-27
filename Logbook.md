@@ -2,7 +2,7 @@
 `I will construct logically and syntactically correct programs by utilising appropriate  programming constructs, notations and conventions. I will also demonstrate systematic testing of programmed solutions to identify and correct  syntax, semantic and logical errors `
 # Week 1
 ## Input
-` `
+![Alt Text](../assets/week1input.png)
 ## Output
 ` `
 # Week 2 
