@@ -13,9 +13,9 @@
 
 ## Output
 ### Task 1
-
+![image](https://github.com/user-attachments/assets/6e72b29b-dab4-4442-a7b8-a0440ab87c5b)
 ### Task 2
-
+![image](https://github.com/user-attachments/assets/5690f493-d69f-4d5a-bb92-19d06d5bde0f)
 ### Task 3
 ![image](https://github.com/user-attachments/assets/5f9fb71a-d285-4df0-bbed-51668bcb4ca6)
 
