@@ -4,13 +4,14 @@
 # Week 1
 
 ## Input
-![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-TymekStasiak/blob/main/week1input.png?raw=true)
-![image](https://github.com/user-attachments/assets/ade223d7-1cf3-43fd-8ca5-4cee5d05f86c)
+### Task 1
+### Task 2
+### Task 3
 
 ## Output
-![image](https://github.com/user-attachments/assets/b98810f5-bb92-419e-b733-ee8c06015e82)
-![image](https://github.com/user-attachments/assets/afe18e60-4115-45ac-aa3f-4ba71a5723e4)
-
+### Task 1
+### Task 2
+### Task 3
 
 # Week 2 
 ## Iteration
