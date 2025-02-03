@@ -10,6 +10,12 @@
 ![image](https://github.com/user-attachments/assets/859ab4e3-4982-47f8-b52d-045199f3b7c6)
 ### Task 3
 ![image](https://github.com/user-attachments/assets/62d754e5-111e-459a-bf18-494a53777386)
+### Task 4
+### Task 5
+### Task 6
+### Task 7
+### Task 8
+### Task 9
 
 ## Output
 ### Task 1
@@ -18,6 +24,12 @@
 ![image](https://github.com/user-attachments/assets/5690f493-d69f-4d5a-bb92-19d06d5bde0f)
 ### Task 3
 ![image](https://github.com/user-attachments/assets/5f9fb71a-d285-4df0-bbed-51668bcb4ca6)
+### Task 4
+### Task 5
+### Task 6
+### Task 7
+### Task 8
+### Task 9
 
 # Week 2 
 ## Iteration
