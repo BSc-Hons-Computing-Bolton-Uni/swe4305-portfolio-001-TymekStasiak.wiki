@@ -80,22 +80,70 @@
 
 # Week 2 
 ## Iteration/Selection
+
 ### Task 1
 ![image](https://github.com/user-attachments/assets/45524634-14cb-40e7-b41a-3a90b9661a98)
+
+`Output`
+
+![image](https://github.com/user-attachments/assets/ff7ff399-162e-4807-9672-770cfd036297)
+
 ### Task 2
+
 ![image](https://github.com/user-attachments/assets/e316845e-db91-4f31-b87d-8a87f346272a)
+
+`Output`
+
+![image](https://github.com/user-attachments/assets/c4f4edaf-b6f7-4e9f-be82-eab166399f56)
+
 ### Task 3
+
 ![image](https://github.com/user-attachments/assets/3621f8f9-cd31-4c65-a75b-7aa195dc6c12)
+
+`Output`
+
+![image](https://github.com/user-attachments/assets/52606eb7-99e6-40ae-a254-6c162c495628)
+
 ### Task 4
+
 ![image](https://github.com/user-attachments/assets/50533a93-cc63-4ad1-8cba-05d1a01e9e6f)
+
+`Output`
+
+![image](https://github.com/user-attachments/assets/0fb86745-e74b-4f6b-ac7f-a7aba06f51f3)
+
 ### Task 5
+
 ![image](https://github.com/user-attachments/assets/74d9745f-376e-4220-bf3d-2f9480a70d3c)
-### Task 6
+
+`Output`
+
 ![image](https://github.com/user-attachments/assets/14aa741a-6f00-41b2-9b3c-69d488480fc4)
+
+### Task 6
+
+![image](https://github.com/user-attachments/assets/9323d770-a73c-4222-9d64-3cf1573a5bac)
+
+`Output`
+
+![image](https://github.com/user-attachments/assets/b058a88f-01f7-4460-aca4-39302cd0dd86)
+
 ### Task 7
+
 ![image](https://github.com/user-attachments/assets/9db0cceb-40c2-4ed3-90b9-5f5fd1cb68fb)
+
+`Output`
+
+![image](https://github.com/user-attachments/assets/834995ca-86c2-4042-b47b-c1063cbd991a)
+
 ### Task 8
+
 ![image](https://github.com/user-attachments/assets/46df6d32-7bd8-4433-95d4-5cd3dc94372f)
+
+`Output`
+
+![image](https://github.com/user-attachments/assets/fa2e7245-9d9b-41e7-9f92-cea7ca299b94)
+
 
 # Week 3 
 ## Classes/Objects
