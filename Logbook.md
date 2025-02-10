@@ -75,6 +75,7 @@
 ![image](https://github.com/user-attachments/assets/228eed7e-6b4d-4ae5-b987-a3e1df5dc65d)
 
 `Output`
+
 ![image](https://github.com/user-attachments/assets/4bc60705-3b94-4798-92ca-2f25c9213c1d)
 
 # Week 2 
