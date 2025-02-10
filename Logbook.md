@@ -118,7 +118,7 @@
 
 `Output`
 
-![image](https://github.com/user-attachments/assets/14aa741a-6f00-41b2-9b3c-69d488480fc4)
+![image](https://github.com/user-attachments/assets/022f20ab-3b73-45c2-8d6c-ecb6884b0a83)
 
 ### Task 6
 
