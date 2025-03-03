@@ -4,6 +4,7 @@
 # Week 1
 
 ## Input/Output
+
 `Within the Main.java file, add a line of code within the main method that will output the text "Hello  World!" to the screen.`
 ### Task 1
 `Input` 
@@ -13,6 +14,7 @@
  `Output`
 
 ![image](https://github.com/user-attachments/assets/6e72b29b-dab4-4442-a7b8-a0440ab87c5b)
+
 `Now amend Main.java to enable the program to enter a user's name and store in a variable.  Change the output of "Hello World!" so that the program outputs a personal greeting to the name  entered`
 ### Task 2
 `Input`
@@ -23,6 +25,9 @@
 
 ![image](https://github.com/user-attachments/assets/5690f493-d69f-4d5a-bb92-19d06d5bde0f)
 ### Task 3
+
+`Design a program that asks the user to enter values for the length and height of a rectangle and  then outputs the perimeter and area of the rectangle to the screen.`
+
 `Input`
 
 ![image](https://github.com/user-attachments/assets/62d754e5-111e-459a-bf18-494a53777386)
@@ -31,6 +36,9 @@
 
 ![image](https://github.com/user-attachments/assets/5f9fb71a-d285-4df0-bbed-51668bcb4ca6)
 ### Task 4
+
+`Write a program that calculates and displays the average of two numbers entered. Check this  program works for whole and decimal values.`
+
 `Input`
 
 ![image](https://github.com/user-attachments/assets/dce7f0f3-0505-421c-9dcc-f092daac32c0)
