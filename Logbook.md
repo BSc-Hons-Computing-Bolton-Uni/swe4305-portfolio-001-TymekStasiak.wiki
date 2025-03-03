@@ -243,7 +243,7 @@
 ### Task 11
 `Test that you can instantiate the Course class (passing in values for the course you are enrolled on:  the course name and code). Then call the 'enrol' method on the student object you created  previously and pass in the object of course.`
 
-![image](https://github.com/user-attachments/assets/18272da9-559a-4304-b866-7fbf7f96981c)
+![image](https://github.com/user-attachments/assets/4fbb7d9a-2e87-4360-93ee-9980ffb86b8e)
 
 ### Task 12
 `Finally, test that the student object has enrolled on the course by calling the print method on the  student object. This should display both the student details as well as the course details.`
