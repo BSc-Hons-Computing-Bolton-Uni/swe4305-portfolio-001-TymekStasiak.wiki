@@ -26,7 +26,8 @@
 
 `Output`
 
-![image](https://github.com/user-attachments/assets/5690f493-d69f-4d5a-bb92-19d06d5bde0f)
+![image](https://github.com/user-attachments/assets/b4c74ffb-6df3-4246-b8eb-581e6a912158)
+
 ### Task 3
 
 `Design a program that asks the user to enter values for the length and height of a rectangle and  then outputs the perimeter and area of the rectangle to the screen.`
