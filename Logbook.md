@@ -209,7 +209,7 @@
 ### Task 5
 `Test that these values have been passed and assigned correctly by calling the print method on your  student object. `
 
-![image](https://github.com/user-attachments/assets/2d171fef-d8dd-40df-84c7-9b3908f75866)
+![image](https://github.com/user-attachments/assets/7478c8d7-2c43-474a-879e-516cc7c1240e)
 
 
 ### Task 6 
