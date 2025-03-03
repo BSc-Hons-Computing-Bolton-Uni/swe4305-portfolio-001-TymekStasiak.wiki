@@ -113,7 +113,7 @@
 
 `Output`
 
-![image](https://github.com/user-attachments/assets/ff7ff399-162e-4807-9672-770cfd036297)
+![image](https://github.com/user-attachments/assets/45b382cb-7843-496e-8edc-d69ca6f8f7dc)
 
 ### Task 2
 `Write a program that enables a student to enter a letter grade (A, B, C, D, E or F), then convert that  to a university undergraduate classification (1st, 2:1, 2:2, 3rd, ordinary, fail). `
@@ -122,7 +122,7 @@
 
 `Output`
 
-![image](https://github.com/user-attachments/assets/c4f4edaf-b6f7-4e9f-be82-eab166399f56)
+![image](https://github.com/user-attachments/assets/4d67f064-ce04-404b-be4a-9329fd95d348)
 
 ### Task 3
 `Output the digits between the range of 0 to 9 using a loop. `
@@ -131,7 +131,7 @@
 
 `Output`
 
-![image](https://github.com/user-attachments/assets/52606eb7-99e6-40ae-a254-6c162c495628)
+![image](https://github.com/user-attachments/assets/f8e85590-55ab-44f0-8c92-a2b8b76d7dd0)
 
 ### Task 4
 `Write a program that uses a loop to efficiently print the "seven times multiplication table".`
@@ -140,7 +140,7 @@
 
 `Output`
 
-![image](https://github.com/user-attachments/assets/0fb86745-e74b-4f6b-ac7f-a7aba06f51f3)
+![image](https://github.com/user-attachments/assets/5cf5da91-d12c-425d-9791-b8bd4f40d43f)
 
 ### Task 5
 ` Now extend the previous program to ask the user to choose which number they would like to see.  For example, the user would input 5 to then see the five-times-table or could then enter 9 for the  nine-times-table. `
@@ -149,7 +149,7 @@
 
 `Output`
 
-![image](https://github.com/user-attachments/assets/022f20ab-3b73-45c2-8d6c-ecb6884b0a83)
+![image](https://github.com/user-attachments/assets/ea2960d0-13dc-4b5e-ac03-977d1555bb61)
 
 ### Task 6
 `Extend the previous program to include a 'do while' loop that asks the user if they want to restart  the program (to see a different times table). If the user does not wish to continue, then the  program should display an appropriate 'goodbye' message. `
@@ -158,7 +158,7 @@
 
 `Output`
 
-![image](https://github.com/user-attachments/assets/b058a88f-01f7-4460-aca4-39302cd0dd86)
+![image](https://github.com/user-attachments/assets/69728325-a702-4d22-a19c-b7fcc12c0a8e)
 
 ### Task 7
 `Write a new program that asks the user to enter an exam mark (0-100). Write conditional  statements to print out the grade they would achieve from this mark. `
@@ -167,16 +167,16 @@
 
 `Output`
 
-![image](https://github.com/user-attachments/assets/834995ca-86c2-4042-b47b-c1063cbd991a)
+![image](https://github.com/user-attachments/assets/f64b019c-9055-44d9-9897-9a78c644669c)
 
 ### Task 8
 `Write a program that will print only even numbers from a loop that repeats 10 times.`
 
-![image](https://github.com/user-attachments/assets/46df6d32-7bd8-4433-95d4-5cd3dc94372f)
+![image](https://github.com/user-attachments/assets/d7d2a9c0-60df-4900-976d-c95c90a0cd6a)
 
 `Output`
 
-![image](https://github.com/user-attachments/assets/fa2e7245-9d9b-41e7-9f92-cea7ca299b94)
+![image](https://github.com/user-attachments/assets/6441675f-5116-43f4-af37-b8eb701630c1)
 
 
 # Week 3 
