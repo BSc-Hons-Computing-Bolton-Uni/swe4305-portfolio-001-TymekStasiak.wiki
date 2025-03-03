@@ -236,13 +236,19 @@
 ![image](https://github.com/user-attachments/assets/1f1b82f5-2772-4168-81e5-0cbfa522fdfd)
 
 ### Task 10
-``
+`Now modify the print method of the Student class so that it prints out the details of the course the  student is enrolled on. Hint: can you call a method through the course attribute? `
+
+![image](https://github.com/user-attachments/assets/e12242ca-5440-4cb0-87b5-fb5a5a814c91)
 
 ### Task 11
-``
+`Test that you can instantiate the Course class (passing in values for the course you are enrolled on:  the course name and code). Then call the 'enrol' method on the student object you created  previously and pass in the object of course.`
+
+![image](https://github.com/user-attachments/assets/2e26b399-65b2-4eec-b265-9a140ba7a346)
 
 ### Task 12
-``
+`Finally, test that the student object has enrolled on the course by calling the print method on the  student object. This should display both the student details as well as the course details.`
+
+
 # Week 4
 ## Data Structures/Collections
 ` `
