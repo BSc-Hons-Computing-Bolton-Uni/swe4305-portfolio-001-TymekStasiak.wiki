@@ -4,7 +4,7 @@
 # Week 1
 
 ## Input/Output
-
+'Within the Main.java file, add a line of code within the main method that will output the text "Hello  World!" to the screen.'
 ### Task 1
 `Input` 
 
