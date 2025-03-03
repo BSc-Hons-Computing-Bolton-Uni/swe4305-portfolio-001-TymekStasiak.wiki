@@ -97,6 +97,8 @@
 ## Iteration/Selection
 
 ### Task 1
+`Extend exercise 6 from Week 1 to output a message if the user is 18 or older.`
+
 ![image](https://github.com/user-attachments/assets/45524634-14cb-40e7-b41a-3a90b9661a98)
 
 `Output`
@@ -104,6 +106,7 @@
 ![image](https://github.com/user-attachments/assets/ff7ff399-162e-4807-9672-770cfd036297)
 
 ### Task 2
+`Write a program that enables a student to enter a letter grade (A, B, C, D, E or F), then convert that  to a university undergraduate classification (1st, 2:1, 2:2, 3rd, ordinary, fail). `
 
 ![image](https://github.com/user-attachments/assets/e316845e-db91-4f31-b87d-8a87f346272a)
 
@@ -112,6 +115,7 @@
 ![image](https://github.com/user-attachments/assets/c4f4edaf-b6f7-4e9f-be82-eab166399f56)
 
 ### Task 3
+`Output the digits between the range of 0 to 9 using a loop. `
 
 ![image](https://github.com/user-attachments/assets/3621f8f9-cd31-4c65-a75b-7aa195dc6c12)
 
@@ -120,6 +124,7 @@
 ![image](https://github.com/user-attachments/assets/52606eb7-99e6-40ae-a254-6c162c495628)
 
 ### Task 4
+`Write a program that uses a loop to efficiently print the "seven times multiplication table".`
 
 ![image](https://github.com/user-attachments/assets/50533a93-cc63-4ad1-8cba-05d1a01e9e6f)
 
@@ -128,6 +133,7 @@
 ![image](https://github.com/user-attachments/assets/0fb86745-e74b-4f6b-ac7f-a7aba06f51f3)
 
 ### Task 5
+` Now extend the previous program to ask the user to choose which number they would like to see.  For example, the user would input 5 to then see the five-times-table or could then enter 9 for the  nine-times-table. `
 
 ![image](https://github.com/user-attachments/assets/74d9745f-376e-4220-bf3d-2f9480a70d3c)
 
@@ -136,6 +142,7 @@
 ![image](https://github.com/user-attachments/assets/022f20ab-3b73-45c2-8d6c-ecb6884b0a83)
 
 ### Task 6
+`Extend the previous program to include a 'do while' loop that asks the user if they want to restart  the program (to see a different times table). If the user does not wish to continue, then the  program should display an appropriate 'goodbye' message. `
 
 ![image](https://github.com/user-attachments/assets/9323d770-a73c-4222-9d64-3cf1573a5bac)
 
@@ -144,6 +151,7 @@
 ![image](https://github.com/user-attachments/assets/b058a88f-01f7-4460-aca4-39302cd0dd86)
 
 ### Task 7
+`Write a new program that asks the user to enter an exam mark (0-100). Write conditional  statements to print out the grade they would achieve from this mark. `
 
 ![image](https://github.com/user-attachments/assets/9db0cceb-40c2-4ed3-90b9-5f5fd1cb68fb)
 
@@ -152,6 +160,7 @@
 ![image](https://github.com/user-attachments/assets/834995ca-86c2-4042-b47b-c1063cbd991a)
 
 ### Task 8
+`Write a program that will print only even numbers from a loop that repeats 10 times.`
 
 ![image](https://github.com/user-attachments/assets/46df6d32-7bd8-4433-95d4-5cd3dc94372f)
 
