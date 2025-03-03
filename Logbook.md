@@ -38,7 +38,8 @@
 
 `Output`
 
-![image](https://github.com/user-attachments/assets/5f9fb71a-d285-4df0-bbed-51668bcb4ca6)
+![image](https://github.com/user-attachments/assets/f0c053c7-3bd0-4bf3-bdff-6d028c08099b)
+
 ### Task 4
 
 `Write a program that calculates and displays the average of two numbers entered. Check this  program works for whole and decimal values.`
@@ -49,8 +50,10 @@
 
 `Output`
 
-![image](https://github.com/user-attachments/assets/a1f1f0b1-d082-4f01-b92e-836948cf7773)
+![image](https://github.com/user-attachments/assets/85801f19-b8d6-40cf-9fc7-f2cb54d6df6b)
+
 ### Task 5
+
 `Write a program that allows the user to enter two integer values. The program should then output  the original order they were entered, then output the values in reverse order (swapped). `
 `Input`
 
@@ -58,7 +61,8 @@
 
 `Output`
 
-![image](https://github.com/user-attachments/assets/650f6cdd-9d45-4aa8-8750-97a1f3915adb)
+![image](https://github.com/user-attachments/assets/1725dd24-fa03-4165-9ece-d6ca4dc4debf)
+
 ### Task 6
 `Design a program that allows a user to type in their age. The program should then work out which  year they were born and output this to the screen.`
 `Input`
@@ -67,7 +71,8 @@
 
 `Output`
 
-![image](https://github.com/user-attachments/assets/8bb42084-3401-47d9-a906-063666cd007a)
+![image](https://github.com/user-attachments/assets/9eea6a44-a8a0-4f64-a847-582b138d27bf)
+
 ### Task 7
 `Now modify your solution to question 6, and instead ask the user to type in their date of birth. The  program should then calculate how many days old they are (from today's date). Consider how you  will store the components of the users date of birth (DOB) - which consists of day, month and year.`
 `Input`
@@ -76,7 +81,8 @@
 
 `Output`
 
-![image](https://github.com/user-attachments/assets/7ab098d5-695d-4585-9e39-5323b363f770)
+![image](https://github.com/user-attachments/assets/c0a2972f-0f26-4833-b48b-ac71930e99d7)
+
 ### Task 8
 `Write a program that will convert the number of feet entered to miles. Note: there are 5280 feet to  1 mile. `
 `Input`
@@ -85,7 +91,8 @@
 
 `Output`
 
-![image](https://github.com/user-attachments/assets/541d0522-034a-4f20-b6b5-348b852eb0b2)
+![image](https://github.com/user-attachments/assets/cbf437ea-431c-4cb6-bca4-dc12905b9782)
+
 ### Task 9
 `Write a program that will calculate how much interest will be paid on money invested in a savings  account. The fixed interest rate is 1%. The user should enter the deposit amount and the program  should display how much money the user will have after the interest is paid at the end of the year.`
 `Input`
@@ -94,7 +101,7 @@
 
 `Output`
 
-![image](https://github.com/user-attachments/assets/4bc60705-3b94-4798-92ca-2f25c9213c1d)
+![image](https://github.com/user-attachments/assets/bb63de85-9a1a-4ebc-adf0-67cc83805d37)
 
 # Week 2 
 ## Iteration/Selection
