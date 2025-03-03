@@ -152,6 +152,10 @@
 ![image](https://github.com/user-attachments/assets/a1e09d65-05d2-42c1-aa4e-f15fb9ddd9f6)
 
 
+### Task 2
+![image](https://github.com/user-attachments/assets/488c19b2-4ac4-45e6-a859-ac18924fa7d1)
+
+
 # Week 4
 ## Data Structures/Collections
 ` `
