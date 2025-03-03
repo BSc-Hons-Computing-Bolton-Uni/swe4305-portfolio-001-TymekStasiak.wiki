@@ -160,6 +160,9 @@
 ![image](https://github.com/user-attachments/assets/157a5516-2b9d-4ba5-907c-b177146fb67a)
 
 
+### Task 4
+![image](https://github.com/user-attachments/assets/8051774d-b899-4b84-b5ba-92ab737c357c)
+
 # Week 4
 ## Data Structures/Collections
 ` `
