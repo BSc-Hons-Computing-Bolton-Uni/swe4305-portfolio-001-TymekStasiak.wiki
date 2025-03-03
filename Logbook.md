@@ -175,26 +175,38 @@
 ## Classes/Objects
 
 ### Task 1
+`Declare a Student class with attributes for ID (of data type int) and name (of type String). `
+
 ![image](https://github.com/user-attachments/assets/a1e09d65-05d2-42c1-aa4e-f15fb9ddd9f6)
 
 
 ### Task 2
+`Now define a constructor that will assign values that are passed in for ID and name, to the class  fields of name and ID. `
+
 ![image](https://github.com/user-attachments/assets/488c19b2-4ac4-45e6-a859-ac18924fa7d1)
 
 
 ### Task 3
+`Define a print method that will output the values for these ID and name attributes. `
+
 ![image](https://github.com/user-attachments/assets/157a5516-2b9d-4ba5-907c-b177146fb67a)
 
 
 ### Task 4
+` Now instantiate an object of the Student class (within main), and pass suitable values for student  name (you could use your first name) and an ID number (could be your eight digit ID, or something  similar) to the constructor. `
+
 ![image](https://github.com/user-attachments/assets/8051774d-b899-4b84-b5ba-92ab737c357c)
 
 
 ### Task 5
+`Test that these values have been passed and assigned correctly by calling the print method on your  student object. `
+
 ![image](https://github.com/user-attachments/assets/2d171fef-d8dd-40df-84c7-9b3908f75866)
 
 
 ### Task 6 
+`Now create a Course class with attributes for the (course) code (of data type String), and name (of  data type String).`
+
 ![image](https://github.com/user-attachments/assets/09372410-1b91-4a90-92ac-eabc4a70707a)
 
 # Week 4
