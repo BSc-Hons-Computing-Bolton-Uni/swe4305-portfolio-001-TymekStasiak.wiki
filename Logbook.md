@@ -223,6 +223,11 @@
 
 ![image](https://github.com/user-attachments/assets/e3896141-8f2d-4486-914c-35215b0f418a)
 
+
+### Task 8
+`Add an additional attribute to your Student class - just like you created an attribute (with a data  type and a variable identified) - create an object of the class Course. `
+
+![image](https://github.com/user-attachments/assets/5e5b5c73-fb45-4390-99a9-49c1a85ae575)
 # Week 4
 ## Data Structures/Collections
 ` `
