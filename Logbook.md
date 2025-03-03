@@ -217,6 +217,12 @@
 
 ![image](https://github.com/user-attachments/assets/09372410-1b91-4a90-92ac-eabc4a70707a)
 
+
+### Task 6
+`Furthermore, add a constructor that allows the course code and name to be passed in and assigned  to the corresponding attributes, and also create a print method that prints out the values of the  course attributes to screen. `
+
+![image](https://github.com/user-attachments/assets/e3896141-8f2d-4486-914c-35215b0f418a)
+
 # Week 4
 ## Data Structures/Collections
 ` `
