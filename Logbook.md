@@ -14,7 +14,7 @@
 
  `Output`
 
-![image](https://github.com/user-attachments/assets/6e72b29b-dab4-4442-a7b8-a0440ab87c5b)
+![image](https://github.com/user-attachments/assets/eb781c6b-e066-4a00-b6b9-5bfdc09f32ae)
 
 ### Task 2
 
