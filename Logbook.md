@@ -228,6 +228,21 @@
 `Add an additional attribute to your Student class - just like you created an attribute (with a data  type and a variable identified) - create an object of the class Course. `
 
 ![image](https://github.com/user-attachments/assets/5e5b5c73-fb45-4390-99a9-49c1a85ae575)
+
+
+### Task 9
+` Now write a method with the name 'enrol' to your Student class. This method should allow an  object of the class Course to be passed in, and this should subsequently be assigned to the Student  class attribute of type Course`
+
+![image](https://github.com/user-attachments/assets/1f1b82f5-2772-4168-81e5-0cbfa522fdfd)
+
+### Task 10
+``
+
+### Task 11
+``
+
+### Task 12
+``
 # Week 4
 ## Data Structures/Collections
 ` `
