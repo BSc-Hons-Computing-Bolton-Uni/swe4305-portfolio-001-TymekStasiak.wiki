@@ -4,7 +4,7 @@
 # Week 1
 
 ## Input/Output
-'Within the Main.java file, add a line of code within the main method that will output the text "Hello  World!" to the screen.'
+`Within the Main.java file, add a line of code within the main method that will output the text "Hello  World!" to the screen.`
 ### Task 1
 `Input` 
 
@@ -13,6 +13,7 @@
  `Output`
 
 ![image](https://github.com/user-attachments/assets/6e72b29b-dab4-4442-a7b8-a0440ab87c5b)
+`Now amend Main.java to enable the program to enter a user's name and store in a variable.  Change the output of "Hello World!" so that the program outputs a personal greeting to the name  entered`
 ### Task 2
 `Input`
 
