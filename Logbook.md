@@ -5,8 +5,8 @@
 
 ## Input/Output
 
-`Within the Main.java file, add a line of code within the main method that will output the text "Hello  World!" to the screen.`
 ### Task 1
+`Within the Main.java file, add a line of code within the main method that will output the text "Hello  World!" to the screen.`
 `Input` 
 
 ![image](https://github.com/user-attachments/assets/fef13d0e-2b22-40d9-894f-7d160e8fd6ff)
@@ -15,8 +15,9 @@
 
 ![image](https://github.com/user-attachments/assets/6e72b29b-dab4-4442-a7b8-a0440ab87c5b)
 
-`Now amend Main.java to enable the program to enter a user's name and store in a variable.  Change the output of "Hello World!" so that the program outputs a personal greeting to the name  entered`
 ### Task 2
+
+`Now amend Main.java to enable the program to enter a user's name and store in a variable.  Change the output of "Hello World!" so that the program outputs a personal greeting to the name  entered`
 `Input`
 
 ![image](https://github.com/user-attachments/assets/859ab4e3-4982-47f8-b52d-045199f3b7c6)
