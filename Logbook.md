@@ -48,6 +48,7 @@
 
 ![image](https://github.com/user-attachments/assets/a1f1f0b1-d082-4f01-b92e-836948cf7773)
 ### Task 5
+`Write a program that allows the user to enter two integer values. The program should then output  the original order they were entered, then output the values in reverse order (swapped). `
 `Input`
 
 ![image](https://github.com/user-attachments/assets/b80cf550-1c72-45d7-a5dc-7874f521a685)
@@ -56,6 +57,7 @@
 
 ![image](https://github.com/user-attachments/assets/650f6cdd-9d45-4aa8-8750-97a1f3915adb)
 ### Task 6
+`Design a program that allows a user to type in their age. The program should then work out which  year they were born and output this to the screen.`
 `Input`
 
 ![image](https://github.com/user-attachments/assets/74134cfd-d5a3-443b-8990-7b01c7c5206c)
@@ -64,6 +66,7 @@
 
 ![image](https://github.com/user-attachments/assets/8bb42084-3401-47d9-a906-063666cd007a)
 ### Task 7
+`Now modify your solution to question 6, and instead ask the user to type in their date of birth. The  program should then calculate how many days old they are (from today's date). Consider how you  will store the components of the users date of birth (DOB) - which consists of day, month and year.`
 `Input`
 
 ![image](https://github.com/user-attachments/assets/cdf5201f-0dc5-49cf-aee0-2c1af227b357)
@@ -72,6 +75,7 @@
 
 ![image](https://github.com/user-attachments/assets/7ab098d5-695d-4585-9e39-5323b363f770)
 ### Task 8
+`Write a program that will convert the number of feet entered to miles. Note: there are 5280 feet to  1 mile. `
 `Input`
 
 ![image](https://github.com/user-attachments/assets/5dde6aaa-6fd3-4780-9517-43527d1b6951)
@@ -80,6 +84,7 @@
 
 ![image](https://github.com/user-attachments/assets/541d0522-034a-4f20-b6b5-348b852eb0b2)
 ### Task 9
+`Write a program that will calculate how much interest will be paid on money invested in a savings  account. The fixed interest rate is 1%. The user should enter the deposit amount and the program  should display how much money the user will have after the interest is paid at the end of the year.`
 `Input`
 
 ![image](https://github.com/user-attachments/assets/228eed7e-6b4d-4ae5-b987-a3e1df5dc65d)
