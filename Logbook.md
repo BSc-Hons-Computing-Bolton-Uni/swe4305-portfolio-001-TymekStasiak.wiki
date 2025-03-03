@@ -147,7 +147,9 @@
 
 # Week 3 
 ## Classes/Objects
-` `
+
+### Task 1
+![image](https://github.com/user-attachments/assets/a1e09d65-05d2-42c1-aa4e-f15fb9ddd9f6)
 
 
 # Week 4
