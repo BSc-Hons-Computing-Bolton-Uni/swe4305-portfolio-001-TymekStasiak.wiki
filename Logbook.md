@@ -272,6 +272,8 @@
 ### Task 4
 `Add an attribute to the Student class, which is an integer array (not ArrayList). This array should be  created to store four integer marks (with values between 0-100).`
 
+![image](https://github.com/user-attachments/assets/11b4063c-79c3-4aee-bf75-ff4affa4c679)
+
 ### Task 5
 `In the constructor of the Student class, assign a mark that will correspond with each module. 6. Now amend the print method to print out the module details from the ArrayList, and also print out  the mark from the marks array.`
 
