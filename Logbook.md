@@ -252,7 +252,9 @@
 
 # Week 4
 ## Data Structures/Collections
-`Building on Week 3, create a Module class with attributes (module) name, (module) code. The  module name and code should be passed into the constructor. `
+
+### Task 1
+`Building on Week 3, create a Module class with attributes (module) name, (module) code. The  module name and code should be passed into the constructor.`
 
 ![image](https://github.com/user-attachments/assets/e405f7c6-9226-40f0-80cd-e07fb65d6e39)
 
