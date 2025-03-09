@@ -261,6 +261,9 @@
 ### Task 2
 `In your Course class (from the previous week), add an attribute that is an instance of the ArrayList  class. Then in your Course constructor, add four module objects (with module names and codes) to  the module ArrayList.`
 
+![image](https://github.com/user-attachments/assets/bf8f4e33-2008-48db-90e7-c29295ae2aa9)
+![image](https://github.com/user-attachments/assets/9e272009-105b-424e-80a8-2a57c5a7b035)
+
 ### Task 3
 `Now modify the print method of the Course class to output the details of the four modules that are  stored in the arraylist.`
 
