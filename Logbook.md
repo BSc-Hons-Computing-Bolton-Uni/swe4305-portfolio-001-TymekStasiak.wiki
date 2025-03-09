@@ -267,6 +267,8 @@
 ### Task 3
 `Now modify the print method of the Course class to output the details of the four modules that are  stored in the arraylist.`
 
+![image](https://github.com/user-attachments/assets/997bffd7-3526-402f-bb50-0d786c36af1a)
+
 ### Task 4
 `Add an attribute to the Student class, which is an integer array (not ArrayList). This array should be  created to store four integer marks (with values between 0-100).`
 
