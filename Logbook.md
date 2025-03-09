@@ -259,34 +259,34 @@
 ![image](https://github.com/user-attachments/assets/e405f7c6-9226-40f0-80cd-e07fb65d6e39)
 
 ### Task 2
-` `
+`In your Course class (from the previous week), add an attribute that is an instance of the ArrayList  class. Then in your Course constructor, add four module objects (with module names and codes) to  the module ArrayList.`
 
 ### Task 3
-` `
+`Now modify the print method of the Course class to output the details of the four modules that are  stored in the arraylist.`
 
 ### Task 4
-` `
+`Add an attribute to the Student class, which is an integer array (not ArrayList). This array should be  created to store four integer marks (with values between 0-100).`
 
 ### Task 5
-` `
+`In the constructor of the Student class, assign a mark that will correspond with each module. 6. Now amend the print method to print out the module details from the ArrayList, and also print out  the mark from the marks array.`
 
 ### Task 6
-` `
+`Now amend the print method to print out the module details from the ArrayList, and also print out  the mark from the marks array.`
 
 ### Task 7
-` `
+`Now write a method in the Module class that will convert a mark to a letter grade. Utilise an  appropriate selection code to return the grade that corresponds to the integer mark that is passed  in. Output this grade inline with the mark in the print method and check that the correct grade is  printed.`
 
 ### Task 8
-` `
+`Now rewrite this to use an enumerate type for Grade.`
 
 ### Task 9
-` `
+`Extension: Write a ModuleMark class to enable marks to be separated from students and modules.  Create a list of students, and then generate marks randomly for each student's four modules.`
 
 ### Task 10
-` `
+`Extension: Write a ModuleMark class to enable marks to be separated from students and modules.  Create a list of students, and then generate marks randomly for each student's four modules.`
 
 ### Task 11
-` `
+`Extension: Furthermore, calculate descriptive statistics such as the minimum mark, the maximum  mark, and the mean mark and print them to screen. Output the student name and the mark for  each of these categories (min, max, mean).`
 
 # Week 5 
 ## Consolidation
