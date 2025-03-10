@@ -6,3 +6,4 @@
 ![project A use case diagram drawio](https://github.com/user-attachments/assets/bf94168d-ecb5-4cd9-992a-cc44ff3d0a52)
 
 ## Class Diagram
+![Project A class diagram drawio](https://github.com/user-attachments/assets/54f3c5f3-7529-45b8-9d51-3ef69582155a)
