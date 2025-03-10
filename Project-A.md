@@ -4,3 +4,5 @@
 
 ## Use Case Diagram
 ![project A use case diagram drawio](https://github.com/user-attachments/assets/bf94168d-ecb5-4cd9-992a-cc44ff3d0a52)
+
+## Class Diagram
