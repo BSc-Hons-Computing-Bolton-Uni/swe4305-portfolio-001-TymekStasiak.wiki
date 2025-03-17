@@ -303,6 +303,8 @@
 ### Task 2
 `The Product class should contain attributes for id, name and quantity. It should also contain a  constructor, setter and getter methods for the attributes, in addition to the print method which will  display the values for each product object.`
 
+![image](https://github.com/user-attachments/assets/6fb02a16-dc93-413b-904d-0a2c83aabb5f)
+
 ### Task 3
 `The StockList class should instantiate the ArrayList class (remember to import) to create a collection  of products. The StockList class should also define methods to add product objects to the products  collection and remove product objects from the collection. It should also contain a find method to  search the collection for the product with the matching data.`
 
