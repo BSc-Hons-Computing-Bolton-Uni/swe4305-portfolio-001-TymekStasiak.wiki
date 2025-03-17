@@ -298,6 +298,8 @@
 ### Task 1
 `Create classes for Product, StockList and StockDemo.`
 
+![image](https://github.com/user-attachments/assets/97abae08-23d5-4c4b-944e-1917a1c47c66)
+
 ### Task 2
 `The Product class should contain attributes for id, name and quantity. It should also contain a  constructor, setter and getter methods for the attributes, in addition to the print method which will  display the values for each product object.`
 
