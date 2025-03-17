@@ -313,6 +313,8 @@
 ### Task 4
 `Next, define a StockDemo class which will define 'test' methods. These test methods should define  the code to create product objects (create three to start with). add them to the products ArrayList  in StockList, remove them, print them, and search via an attribute.`
 
+![image](https://github.com/user-attachments/assets/7d730ebe-be5c-4ac2-aa7e-5939fbece757)
+
 ### Task 5
 `Next, in StockDemo, define a method called 'run' - this should call the other test methods defined  in step 4.`
 
