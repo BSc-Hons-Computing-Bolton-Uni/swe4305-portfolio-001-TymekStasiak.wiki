@@ -277,6 +277,9 @@
 ### Task 5
 `In the constructor of the Student class, assign a mark that will correspond with each module.`
 
+![image](https://github.com/user-attachments/assets/d44877c5-8ebf-45b6-9a6f-673dac35dacb)
+![image](https://github.com/user-attachments/assets/c4b4cce3-736b-4a10-823f-407ac4236584)
+
 ### Task 6
 `Now amend the print method to print out the module details from the ArrayList, and also print out  the mark from the marks array.`
 
