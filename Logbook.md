@@ -308,6 +308,8 @@
 ### Task 3
 `The StockList class should instantiate the ArrayList class (remember to import) to create a collection  of products. The StockList class should also define methods to add product objects to the products  collection and remove product objects from the collection. It should also contain a find method to  search the collection for the product with the matching data.`
 
+![image](https://github.com/user-attachments/assets/010491aa-769c-49b6-b481-cd840b61d155)
+
 ### Task 4
 `Next, define a StockDemo class which will define 'test' methods. These test methods should define  the code to create product objects (create three to start with). add them to the products ArrayList  in StockList, remove them, print them, and search via an attribute.`
 
