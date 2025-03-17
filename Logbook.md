@@ -286,6 +286,9 @@
 ### Task 7
 `Now write a method in the Module class that will convert a mark to a letter grade. Utilise an  appropriate selection code to return the grade that corresponds to the integer mark that is passed  in. Output this grade inline with the mark in the print method and check that the correct grade is  printed.`
 
+![image](https://github.com/user-attachments/assets/091f7954-e33a-4ad4-978c-306edb602574)
+![image](https://github.com/user-attachments/assets/8566b4f5-38b4-44e3-a81d-a523eb5871fb)
+
 ### Task 8
 `Now rewrite this to use an enumerate type for Grade.`
 
