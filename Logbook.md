@@ -292,6 +292,8 @@
 ### Task 8
 `Now rewrite this to use an enumerate type for Grade.`
 
+![image](https://github.com/user-attachments/assets/3babb288-7bdd-4646-b1d6-fa61a4bbdfd0)
+
 # Week 5 
 ## Consolidation
 ` `
