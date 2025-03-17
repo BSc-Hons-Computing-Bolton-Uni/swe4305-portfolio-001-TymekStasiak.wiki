@@ -318,6 +318,8 @@
 ### Task 5
 `Next, in StockDemo, define a method called 'run' - this should call the other test methods defined  in step 4.`
 
+![image](https://github.com/user-attachments/assets/0ef4c3e7-cae5-4028-a816-64a5165d8183)
+
 ### Task 6
 `Then finally in main, instantiate the StockDemo class and call the run method to initiate the  program.`
 
