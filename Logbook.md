@@ -292,15 +292,6 @@
 ### Task 8
 `Now rewrite this to use an enumerate type for Grade.`
 
-### Task 9
-`Extension: Write a ModuleMark class to enable marks to be separated from students and modules.  Create a list of students, and then generate marks randomly for each student's four modules.`
-
-### Task 10
-`Extension: Write a ModuleMark class to enable marks to be separated from students and modules.  Create a list of students, and then generate marks randomly for each student's four modules.`
-
-### Task 11
-`Extension: Furthermore, calculate descriptive statistics such as the minimum mark, the maximum  mark, and the mean mark and print them to screen. Output the student name and the mark for  each of these categories (min, max, mean).`
-
 # Week 5 
 ## Consolidation
 ` `
