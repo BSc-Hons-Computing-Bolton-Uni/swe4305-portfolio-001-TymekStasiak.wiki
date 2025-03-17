@@ -323,3 +323,5 @@
 ### Task 6
 `Then finally in main, instantiate the StockDemo class and call the run method to initiate the  program.`
 
+![image](https://github.com/user-attachments/assets/2740b8bb-d57a-4e32-ab08-4660ad0b5378)
+
