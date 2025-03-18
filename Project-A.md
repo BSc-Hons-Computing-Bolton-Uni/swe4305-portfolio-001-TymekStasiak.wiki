@@ -10,6 +10,6 @@
 ![image](https://github.com/user-attachments/assets/52de8973-4069-4bc9-99e4-cdf6fa2e38f9)
 
 ## Class Diagram
-![image](https://github.com/user-attachments/assets/fcca678f-e749-479c-9ec1-51dcd1f2f052)
+![image](https://github.com/user-attachments/assets/eb3e918c-b50b-45f9-88b0-698be5a12155)
 
 # Project Code
