@@ -6,7 +6,9 @@
 ![Project B use case drawio](https://github.com/user-attachments/assets/f8d47a8e-c143-4407-ae88-93effee733b0)
 
 ## Use Case Description
+![image](https://github.com/user-attachments/assets/f8419892-7863-4c3a-be53-5473e875b38f)
 
 ## Class Diagram
+![image](https://github.com/user-attachments/assets/2cd60065-bd0e-4e0a-8874-d3cc14c47a4a)
 
 # Project Video Showcase
