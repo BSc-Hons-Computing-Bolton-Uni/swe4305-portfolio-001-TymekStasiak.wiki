@@ -9,4 +9,4 @@
 
 ## Class Diagram
 
-# Project video showcase
+# Project Video Showcase
