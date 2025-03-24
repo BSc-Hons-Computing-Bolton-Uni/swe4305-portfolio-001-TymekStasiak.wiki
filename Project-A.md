@@ -13,11 +13,7 @@
 ![image](https://github.com/user-attachments/assets/4587174a-fc79-45ce-b3c1-39f2c6de242c)
 
 # Project Code
-<div style="max-height: 400px; overflow-y: scroll; overflow-x: auto; white-space: nowrap;">
-  <pre>
-    <code class="java">
-// Java code for Music Streaming App
-
+```java
 import java.util.*;
 
 // Song class to store details about song
@@ -160,6 +156,3 @@ class MusicStreamingApp {
         }
     }
 }
-    </code>
-  </pre>
-</div>
