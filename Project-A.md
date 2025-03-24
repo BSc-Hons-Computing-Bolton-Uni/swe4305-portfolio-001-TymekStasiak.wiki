@@ -13,7 +13,12 @@
 ![image](https://github.com/user-attachments/assets/4587174a-fc79-45ce-b3c1-39f2c6de242c)
 
 # Project Code
-``` import java.util.*;
+<div style="max-height: 400px; overflow-y: scroll; overflow-x: auto; white-space: nowrap;">
+  <pre>
+    <code class="java">
+// Java code for Music Streaming App
+
+import java.util.*;
 
 // Song class to store details about song
 class Song {
@@ -155,4 +160,6 @@ class MusicStreamingApp {
         }
     }
 }
-```
+    </code>
+  </pre>
+</div>
