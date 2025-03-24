@@ -13,9 +13,9 @@
 ![image](https://github.com/user-attachments/assets/4587174a-fc79-45ce-b3c1-39f2c6de242c)
 
 # Project Code
-```java
-import java.util.*;
-
+<div style="max-width: 600px; max-height: 300px; overflow: auto; border: 1px solid #ccc; padding: 10px; background-color: #f4f4f4; font-family: monospace;">
+  <pre>
+    <code class="java">
 // Song class to store details about song
 class Song {
     private String title;
@@ -156,3 +156,6 @@ class MusicStreamingApp {
         }
     }
 }
+    </code>
+  </pre>
+</div>
