@@ -10,6 +10,7 @@
 ![image](https://github.com/user-attachments/assets/52de8973-4069-4bc9-99e4-cdf6fa2e38f9)
 
 ## Class Diagram
-![image](https://github.com/user-attachments/assets/4587174a-fc79-45ce-b3c1-39f2c6de242c)
+![image](https://github.com/user-attachments/assets/b2f2e14e-fd3d-498b-93da-b28541cdf986)
+
 
 # Project Video Showcase
