@@ -6,7 +6,7 @@
 ![Project B use case drawio](https://github.com/user-attachments/assets/f8d47a8e-c143-4407-ae88-93effee733b0)
 
 ## Use Case Description
-![image](https://github.com/user-attachments/assets/f8419892-7863-4c3a-be53-5473e875b38f)
+![image](https://github.com/user-attachments/assets/a6b18766-5546-49e7-9c0c-e36d6ee3af7f)
 
 ## Class Diagram
 ![image](https://github.com/user-attachments/assets/fc7f4c0f-2386-49ed-8a28-43821b0bbbd3)
