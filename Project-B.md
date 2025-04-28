@@ -14,4 +14,27 @@
 # Project Video Showcase
 
 
-(Information for Project B)
+# (Information for Project B)
+
+![image](https://github.com/user-attachments/assets/302a1286-7d6d-40fe-9562-9a48fc731635)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
