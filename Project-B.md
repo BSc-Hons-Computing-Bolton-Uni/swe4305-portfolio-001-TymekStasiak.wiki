@@ -12,3 +12,6 @@
 ![image](https://github.com/user-attachments/assets/fc7f4c0f-2386-49ed-8a28-43821b0bbbd3)
 
 # Project Video Showcase
+
+
+(Information for Project B)
